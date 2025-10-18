@@ -1,0 +1,13 @@
+[package]
+name = "shell-exec"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+shell-common = { path = "../shell-common" }
+shell-env = { path = "../shell-env" }
+shell-parser = { path = "../shell-parser" }
+shell-sys = { path = "../shell-sys" }

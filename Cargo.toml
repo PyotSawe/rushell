@@ -1,0 +1,29 @@
+[package]
+name = "rushell"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+members = [
+    "crates/shell-common",
+    "crates/shell-core",
+    "crates/shell-sys",
+    "crates/shell-env",
+    "crates/shell-parser",
+    "crates/shell-exec",
+    "crates/shell-ui",
+    "crates/shell-plugin",
+]
+resolver = "2"
+
+[dependencies]
+shell-common = { path = "crates/shell-common" }
+shell-core = { path = "crates/shell-core" }
+shell-sys = { path = "crates/shell-sys" }
+shell-env = { path = "crates/shell-env" }
+shell-parser = { path = "crates/shell-parser" }
+shell-exec = { path = "crates/shell-exec" }
+shell-ui = { path = "crates/shell-ui" }
+shell-plugin = { path = "crates/shell-plugin" }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }

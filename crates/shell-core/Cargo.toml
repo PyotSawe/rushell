@@ -1,0 +1,17 @@
+[package]
+name = "shell-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+shell-common = { path = "../shell-common" }
+shell-env = { path = "../shell-env" }
+shell-parser = { path = "../shell-parser" }
+shell-exec = { path = "../shell-exec" }
+shell-ui = { path = "../shell-ui" }
+tokio = { version = "1", features = ["rt-multi-thread", "signal", "sync"] }
+tracing = "0.1"
+libc = "0.2"
